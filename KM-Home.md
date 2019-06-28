@@ -1,0 +1,14 @@
+#  AS91896/AS91897
+
+91896 (version 1) Use advanced programming techniques to develop a computer program (6 credits)
+
+91897 (version 1) Use advanced processes to develop a digital technologies outcome (6 credits)
+
+Digital Technologies 2.7_2.8 Version 1
+
+Zachary Saunders - Year 12
+------------------------------------------------------------------------------------------------
+This is King K. Rool
+![](https://i1.sndcdn.com/artworks-000389637477-x3sqlk-t500x500.jpg)
+
+K. Rool is the king of the Kremlings. A band of crocodilian misfits that work to disrupt peace on DK island. In my game the player character will control King K. Rool as they are left alone to collect bananas and escape from DK island. 
