@@ -17,4 +17,4 @@ K. Rool is the king of the Kremlings. A band of crocodilian misfits that work to
 This is Kuluru
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Krool_Stand.png)
 
-Kuluru is King K. Rool's younger brother and has been tasked with seizing banana's from Kong island
+Kuluru is King K. Rool's younger brother and has been tasked with seizing banana's from Kong DK island. Kuluru will be the controllable player character in the game and will act as the protagonist. 
