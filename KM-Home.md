@@ -11,10 +11,10 @@ Zachary Saunders - Year 12
 This is King K. Rool
 ![](https://i1.sndcdn.com/artworks-000389637477-x3sqlk-t500x500.jpg)
 
-K. Rool is the king of the Kremlings. A band of crocodilian misfits that work to disrupt peace on DK island. In my game the player character will control King K. Rool left alone to collect bananas and reach the peak of DK island. The game will consist of four levels that work to progress K. Rool's journey to the top of DK island. Level one will be King K. Rool's ship docked on the edge of the island. Level two will be a jungle landscape on the lower part of the island shrouded by the trees. Level three will be in a cavern area with darker lighting. The final stage, level four, will be located atop the snowy island peak of DK island. My game takes its inspiration from the famous Nintendo franchise 'Donkey Kong'.
+K. Rool is the king of the Kremlings. A band of crocodilian misfits that work to disrupt peace on DK island. King K. Rool has left his brother(Kuluru) to collect bananas and reach the peak of DK island. The game will consist of four levels that work to progress Kuluru's journey to the top of DK island. Level one will be King K. Rool's ship docked on the edge of the island. Level two will be a jungle landscape on the lower part of the island shrouded by the trees. Level three will be in a cavern area with darker lighting. The final stage, level four, will be located atop the snowy island peak of DK island. My game takes its inspiration from the famous Nintendo franchise 'Donkey Kong'.
 
 ------------------------------------------------------------------------------------------------
 This is Kuluru
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Krool_Idle.png)
 
-Kuluru is King K. Rool's younger brother and has been tasked with seizing banana's from Kong DK island. Kuluru will be the controllable player character in the game and will act as the protagonist. 
+Kuluru is King K. Rool's younger brother and has been tasked with seizing banana's from Kong DK island. Kuluru will be the controllable player character in the game and will act as the protagonist. To impress his older brother King K. Rool, Kuluru has taken up the quest to collect bananas and prove his might by reaching the peak of DK island. This task will be the main focus of the game.
