@@ -17,3 +17,13 @@ Zachary Saunders - Year 12
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Krool_Hover.gif)
 
 ## Backgrounds
+
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Cavern_1.png)
+
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Cavern_2.jpg)
+
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Cavern_3.gif)
+
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Jungle_1.png)
+
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Ship_1.png)
