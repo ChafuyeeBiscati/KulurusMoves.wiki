@@ -11,9 +11,5 @@ Digital Technologies 2.7_2.8 Version 1
 Zachary Saunders - Year 12
 ------------------------------------------------------------------------------------------------
 ## Sprites
-
-Kuluru_Idle_ Animation
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Krool_Idle.png)
-
-Kuluru_Fly_Animation
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Krool_Hover.gif)
