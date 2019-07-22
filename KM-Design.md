@@ -9,21 +9,38 @@
 Digital Technologies 2.7_2.8 Version 1
 
 Zachary Saunders - Year 12
-------------------------------------------------------------------------------------------------
-## Sprites
+# Sprites
 
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Krool_Idle_Show.png)
 
+---Default Idle Display for Player Character. Involves no animation---
+
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Krool_Hover.gif)
+
+---Default Display for Player Character During Movement. Minor animation involved---
 
 ## Backgrounds
 
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Mountain_1.png)
+
+---Background preset for fourth level 'Snowy Mountain'---
+
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Cavern_1.png)
+
+---Background preset for third level 'Creepy Caverns'. Option One---
 
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Cavern_2.jpg)
 
+---Background preset for third level 'Creepy Caverns'. Option Two---
+
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Cavern_3.gif)
+
+---Background preset for third level 'Creepy Caverns'. Option Three---
 
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Jungle_1.png)
 
+---Background preset for second level 'Lower Jungles'---
+
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Ship_1.png)
+
+---Background preset for first level 'Krool's Ship'---
