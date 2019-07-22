@@ -19,6 +19,10 @@ Zachary Saunders - Year 12
 
 ---Default Display for Player Character During Movement. Minor animation involved---
 
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Monkey_Sprite.png)
+
+---Default Display for Standard Enemy. No Animation Involved---
+
 ## Backgrounds
 
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Mountain_1.png)
