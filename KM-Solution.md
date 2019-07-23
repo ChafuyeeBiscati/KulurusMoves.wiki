@@ -11,3 +11,11 @@ Digital Technologies 2.7_2.8 Version 1
 Zachary Saunders - Year 12
 ------------------------------------------------------------------------------------------------
 ## Pseudo-Code
+
+_Display Initial Screen_
+
+_Declare The Variables To Be Used_
+
+_Display Instructions_
+
+_Get a Valid Player Name_
