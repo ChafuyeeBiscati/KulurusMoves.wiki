@@ -22,3 +22,8 @@ This is Kuluru
 Kuluru is King K. Rool's younger brother and has been tasked with seizing banana's from DK island. Kuluru will be the controllable player character in the game and will act as the protagonist. To impress his older brother King K. Rool, Kuluru has taken up the quest to collect bananas and prove his might by reaching the peak of DK island. This task will be the main focus of the game and will encompass all four levels.
 
 ------------------------------------------------------------------------------------------------
+My Initial Wire-frame
+
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/KM_Wireframe.png)
+
+This is a display projection of what my program may look like as it is developing. It mostly acts as a point of reference for my design as the move through the various steps of development. I may stray from this design as I move forward or I may not. 
