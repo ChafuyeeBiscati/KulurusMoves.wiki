@@ -19,3 +19,5 @@ _Declare The Variables To Be Used_
 _Display Instructions_
 
 _Get a Valid Player Name_
+
+_When The Player Clicks 'Begin Adventure', Enable Timer To Start The Program_
