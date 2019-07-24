@@ -26,4 +26,4 @@ My Initial Wire-frame
 
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/KM_Wireframe.png)
 
-This is a display projection of what my program may look like as it is developing. It mostly acts as a point of reference for my design as the move through the various steps of development. I may stray from this design as I move forward or I may not. 
+This is a display projection of what my program may look like as it is developing. It mostly acts as a point of reference for my design as the move through the various steps of development. I may stray from this design as I move forward as I do not want to confine my design. 
