@@ -21,3 +21,45 @@ _Display Instructions_
 _Get a Valid Player Name_
 
 _When The Player Clicks 'Begin Adventure', Enable Timer To Start The Program_
+
+## Inputs
+
+**User's Name**
+
+**Number Of Lives**
+
+**A Mouse Click to Start, Pause and Exit the Program**
+
+**Left and Right Arrow Keys Pressed to Move the Player Character Left and Right**
+
+**Up and Down Arrow Keys Pressed to Move the Player Character Up and Down**
+
+**Space-bar Pressed to Fire a Projectile**
+
+## Outputs
+
+**Display the players name that they have previously entered**
+
+**Display the Initial Score of 0 and The Updated Score as the Program Runs**
+
+**Display the value of Player Lives and Show When a Life is Lost**
+
+**Display the Level Number that the User is on (1-4)**
+
+**Display the Player Character in Idle Animation (Krool_Idle)**
+
+**Display the Player Character in Movement Animation (Krool_Hover)**
+
+**Display the Enemies Moving Across the Screen (Left to Right)**
+
+## Variables
+
+_Score As An Integer_
+
+_Lives As An Integer_
+
+_**TO BE CONTINUED**_
+
+## Processing 
+
+`The program 'Kuluru's Moves' needs to move the enemies across the panel (KMPanel) from left to right with variable speeds. The program must ensure that a valid number of lives integer and a valid name string is entered before beginning. Displaying a list of instructions and helping the player understand what they need to do is necessary before beginning. The program will need to take into account the level it is currently on during the timer. Collisions between the player character and enemies must be acted on by the program in terms of the score and life variables. As the level Integer increases the speed and number of enemies must also gradually increase. The enemies must also be monitored in terms of location as when they pass a certain point on the right side of the panel their trajectory must reset. the program must ensure that the player character cannot make its way of the panel as to where to cannot see its location. A timer will be used to control the player characters movement and the movement of the enemies. The program will monitor for the input of a KeyDown event to know whether or not the user has clicked one of the keys. A similar strategy will be used for a KeyUp event to ensure smoother movements with the player character. `
