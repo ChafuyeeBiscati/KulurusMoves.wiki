@@ -13,3 +13,7 @@ Digital Technologies 2.7_2.8 Version 1
 ## First Development 
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/KMExample_1.PNG)
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/KMCode_1.PNG)
+
+## Second Development 
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/KMCode_2.PNG)
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/KMExample_2.PNG)
