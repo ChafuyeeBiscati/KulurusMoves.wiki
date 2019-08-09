@@ -45,6 +45,8 @@ Zachary Saunders - Year 12
 
 ---Background preset for second level 'Lower Jungles'---
 
-![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Ship_1.png)
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/KMDesign/LANDSCAPES/Ship_1.png)
 
 ---Background preset for first level 'Krool's Ship'---
+
+
