@@ -15,11 +15,11 @@ Zachary Saunders - Year 12
 
 ---Default Idle Display for Player Character. Involves no animation---
 
-![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Krool_Hover.gif)
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/KMDesign/CHARACTERS/Krool_Hover.gif)
 
 ---Default Display for Player Character During Movement. Minor animation involved---
 
-![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Monkey_Sprite.png)
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/KMDesign/CHARACTERS/Monkey_Sprite.png)
 
 ---Default Display for Standard Enemy. No Animation Involved---
 
