@@ -26,4 +26,13 @@ My Initial Wire-frame
 
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/KM_Wireframe.png)
 
-This is a display projection of what my program may look like as it is developing. It mostly acts as a point of reference for my design as the move through the various steps of development. I may stray from this design as I move forward as I do not want to confine my design. 
+This is a display projection of what my program may look like as it is developing. It mostly acts as a point of reference for my design as the move through the various steps of development. I may stray from this design as I move forward as I do not want to confine my design.
+
+NEW DEVELOPMENTS
+AS OF 12/08/19
+------------------------------------------------------------------------------------------------
+This is Kuluru (updated)
+
+
+
+Kuluru is a Kremling who is working on a special job for King K. Rool. To prove himself as a valuable member of the kremlings Kuluru must make it through various scenarios on DK Isle. I have chosen to change the main character to a different model and identity that is more fitting for a younger audience.
