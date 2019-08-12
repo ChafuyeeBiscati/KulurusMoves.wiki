@@ -16,7 +16,7 @@ This is King K. Rool
 K. Rool is the king of the Kremlings. A band of crocodilian misfits that work to disrupt peace on DK island. King K. Rool has left his brother(Kuluru) to collect bananas and reach the peak of DK island. The game will consist of four levels that work to progress Kuluru's journey to the top of DK island. Level one will be King K. Rool's ship docked on the edge of the island. Level two will be a jungle landscape on the lower part of the island shrouded by the trees. Level three will be in a cavern area with darker lighting. The final stage, level four, will be located atop the snowy island peak of DK island. My game takes its inspiration from the famous Nintendo franchise 'Donkey Kong'.
 
 ------------------------------------------------------------------------------------------------
-This is Kuluru
+This is Kuluru(OLD SEE UPDATED DESCRIPTION)
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Kuluru_Blue.png)
 
 Kuluru is King K. Rool's younger brother and has been tasked with seizing banana's from DK island. Kuluru will be the controllable player character in the game and will act as the protagonist. To impress his older brother King K. Rool, Kuluru has taken up the quest to collect bananas and prove his might by reaching the peak of DK island. This task will be the main focus of the game and will encompass all four levels.
@@ -35,4 +35,4 @@ This is Kuluru (updated)
 
 
 
-Kuluru is a Kremling who is working on a special job for King K. Rool. To prove himself as a valuable member of the kremlings Kuluru must make it through various scenarios on DK Isle. I have chosen to change the main character to a different model and identity that is more fitting for a younger audience.
+Kuluru is a Kremling who is working on a special job for King K. Rool. To prove himself as a valuable member of the kremlings Kuluru must make it through various scenarios on DK Isle. I have chosen to change the main character to a different model and identity that is more fitting for a younger audience. the new Kuluru is smaller and more cartoon like, fitted with boxing gloves and a lighter colour scheme. The design of the new player character fits in more with the overall design of my game and the panel elements. 
