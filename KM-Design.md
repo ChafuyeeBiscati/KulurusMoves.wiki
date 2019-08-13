@@ -35,7 +35,7 @@ Zachary Saunders - Year 12
 
 ---Default Display for Mountain Enemy. No Animation Involved---
 
-![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/slime.gif)
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/slime.jpg)
 
 ---Default Display for Cavern Enemy. Minor Animation Involved---
 
