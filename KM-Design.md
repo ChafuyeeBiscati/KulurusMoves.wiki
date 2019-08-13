@@ -23,6 +23,8 @@ Zachary Saunders - Year 12
 
 ---Default Display for Standard Enemy. No Animation Involved---
 
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/KMDesign/CHARACTERS/Seagull.gif)
+
 ## Backgrounds
 
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Mountain_1.png)
