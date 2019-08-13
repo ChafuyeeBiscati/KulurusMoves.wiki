@@ -11,6 +11,10 @@ Digital Technologies 2.7_2.8 Version 1
 Zachary Saunders - Year 12
 # Sprites
 
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/lizard.png)
+
+---UPDATED Idle Display for Player Character. Involves no animation---
+
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Krool_Idle_Show.png)
 
 ---Default Idle Display for Player Character. Involves no animation---
@@ -21,9 +25,19 @@ Zachary Saunders - Year 12
 
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/KMDesign/CHARACTERS/Monkey_Sprite.png)
 
----Default Display for Standard Enemy. No Animation Involved---
+---Default Display for Jungle Enemy. No Animation Involved---
 
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/KMDesign/CHARACTERS/Seagull.gif)
+
+---Default Display for Ship Enemy. Minor Animation Involved---
+
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Yeti.gif)
+
+---Default Display for Mountain Enemy. No Animation Involved---
+
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/slime.gif)
+
+---Default Display for Cavern Enemy. Minor Animation Involved---
 
 ## Backgrounds
 
