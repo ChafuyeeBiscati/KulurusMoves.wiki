@@ -16,11 +16,20 @@ _Display Initial Screen_
 
 _Declare The Variables To Be Used_
 
-_Display Instructions_
-
 _Get a Valid Player Name_
 
-_When The Player Clicks 'Begin Adventure', Enable Timer To Start The Program_
+_Get a Valid lives count_
+
+_When the player clicks "Rat Rumble", "Yeti Confetti", "Crocodile Cacophony", or "Monkey Madness" Display Instructions Depending on Which Button is Pressed_
+
+_Make the Panel Visible_
+
+_Make Panel Background Image Correspond with Chosen Level_
+
+_Start Player Character Timer and Enemy Character Timer_
+
+_When A Enemy Rec Reaches X=675 On The Panel Re-position It At X=0 and Increase Int Score By 10_
+
 
 ## Inputs
 
