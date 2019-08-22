@@ -36,3 +36,39 @@ This is Kuluru (updated)
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/lizard.png)
 
 Kuluru is a Kremling who is working on a special job for King K. Rool. To prove himself as a valuable member of the kremlings Kuluru must make it through various scenarios on DK Isle. I have chosen to change the main character to a different model and identity that is more fitting for a younger audience. the new Kuluru is smaller and more cartoon like, fitted with boxing gloves and a lighter colour scheme. The design of the new player character fits in more with the overall design of my game and the panel elements. 
+
+IMPLICATIONS
+------------------------------------------------------------------------------------------------
+Visual Impairment Recognition
+
+## **_Monochromacy_**
+
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/KMDesign/PROGRESSION/Monochromacy.png)
+
+## **_BlueConeMonochromacy_**
+
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/KMDesign/PROGRESSION/BlueConeMonochromacy.png)
+
+## **_Deuteranomaly_**
+
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/KMDesign/PROGRESSION/Deuteranomaly.png)
+
+## **_Deuteranopia_**
+
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/KMDesign/PROGRESSION/Deuteranopia.png)
+
+## **_Protanomaly_**
+
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/KMDesign/PROGRESSION/Protanomaly.png)
+
+## **_Protanopia_**
+
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/KMDesign/PROGRESSION/Protanopia.png)
+
+## **_Tritanomaly_**
+
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/KMDesign/PROGRESSION/Tritanomaly.png)
+
+## **Tritanopia**
+
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/KMDesign/PROGRESSION/Tritanopia.png)
