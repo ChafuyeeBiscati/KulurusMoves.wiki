@@ -45,6 +45,8 @@ _When A Enemy Rec Reaches X=675 On The Panel Re-position It At X=0 and Increase 
 
 **Space-bar Pressed to Fire a Projectile**
 
+**Level int via button press*
+
 ## Outputs
 
 **Display the players name that they have previously entered**
@@ -53,7 +55,7 @@ _When A Enemy Rec Reaches X=675 On The Panel Re-position It At X=0 and Increase 
 
 **Display the value of Player Lives and Show When a Life is Lost**
 
-**Display the Level Number that the User is on (1-4)**
+**Display the Level Number that the User is on (1-5)**
 
 **Display the Player Character in Idle Animation (Krool_Idle)**
 
@@ -67,7 +69,7 @@ _Score As An Integer_
 
 _Lives As An Integer_
 
-_Levels As An Integer_
+_Level As An Integer_
 
 _Left, Right, Down, Up As Bool_
 
@@ -75,4 +77,4 @@ _Move As A String_
 
 ## Processing 
 
-_The program 'Kuluru's Moves' needs to move the enemies across the panel (KMPanel) from left to right with variable speeds. The program must ensure that a valid number of lives integer and a valid name string is entered before beginning. Displaying a list of instructions and helping the player understand what they need to do is necessary before beginning. The program will need to take into account the level it is currently on during the timer. Collisions between the player character and enemies must be acted on by the program in terms of the score and life variables. As the level Integer increases the speed and number of enemies must also gradually increase. The enemies must also be monitored in terms of location as when they pass a certain point on the right side of the panel their trajectory must reset. the program must ensure that the player character cannot make its way of the panel as to where to cannot see its location. A timer will be used to control the player characters movement and the movement of the enemies. The program will monitor for the input of a KeyDown event to know whether or not the user has clicked one of the keys. A similar strategy will be used for a KeyUp event to ensure smoother movements with the player character. A single panel will exist in the form called 'KMPanel1' this panel will have different properties depending on which button is clicked to start out of four. The different properties involved in the change are mostly to do with aesthetics and perhaps some performance changes._ 
+_The program 'Kuluru's Moves' needs to move the enemies across the panel (KMPanel) from left to right with variable speeds. The program needs to alter the properties of the panel depending on the value of level_int. The program must ensure that a valid number of lives integer and a valid name string is entered before beginning. Displaying a list of instructions and helping the player understand what they need to do is necessary before beginning. The program will need to take into account the level it is currently on during the timer. Collisions between the player character and enemies must be acted on by the program in terms of the score and life variables. As the level Integer increases the speed and number of enemies must also gradually increase. The enemies must also be monitored in terms of location as when they pass a certain point on the right side of the panel their trajectory must reset. the program must ensure that the player character cannot make its way of the panel as to where to cannot see its location. A timer will be used to control the player characters movement and the movement of the enemies. The program will monitor for the input of a KeyDown event to know whether or not the user has clicked one of the keys. A similar strategy will be used for a KeyUp event to ensure smoother movements with the player character. A single panel will exist in the form called 'KMPanel1' this panel will have different properties depending on which button is clicked to start out of four. The different properties involved in the change are mostly to do with aesthetics and perhaps some performance changes._ 
