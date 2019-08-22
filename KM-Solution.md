@@ -20,16 +20,27 @@ _Get a Valid Player Name_
 
 _Get a Valid lives count_
 
-_When the player clicks "Rat Rumble", "Yeti Confetti", "Crocodile Cacophony", or "Monkey Madness" Display Instructions Depending on Which Button is Pressed_
+_When the player clicks "Slime Slumber", "Turtle Trickery", "Yeti Confetti", "Seagull Assault", or "Monkey Madness" Display Instructions Depending on Which Button is Pressed_
 
 _Make the Panel Visible_
 
 _Make Panel Background Image Correspond with Chosen Level_
 
+_Make Panel Enemy 'imageDraw' Correspond with Chosen Level_
+
 _Start Player Character Timer and Enemy Character Timer_
 
-_When A Enemy Rec Reaches X=675 On The Panel Re-position It At X=0 and Increase Int Score By 10_
+_When The enemyRec Reaches X=675 On The Panel Re-position It At X=0 and Increase Int Score By 1_
 
+_When The enemyRec Intersects with kroolRec -1 From Score Integer_
+
+_If Lives Int Equals <1 Then Show Message Box 'Game Over' And Close The Form_
+
+_Else_
+
+_When The Score Int Reaches A Value Of 25 Change int rndmspeed = xspeed.Next(2, 5); to int rndmspeed = xspeed.Next(5, 15);_
+
+_When The Score Int Reaches A Value Of 50 Change int rndmspeed = xspeed.Next(5, 10); to int rndmspeed = xspeed.Next(15, 25);_
 
 ## Inputs
 
@@ -43,8 +54,6 @@ _When A Enemy Rec Reaches X=675 On The Panel Re-position It At X=0 and Increase 
 
 **Up and Down Arrow Keys Pressed to Move the Player Character Up and Down**
 
-**Space-bar Pressed to Fire a Projectile**
-
 **Level int via button press*
 
 ## Outputs
@@ -57,9 +66,7 @@ _When A Enemy Rec Reaches X=675 On The Panel Re-position It At X=0 and Increase 
 
 **Display the Level Number that the User is on (1-5)**
 
-**Display the Player Character in Idle Animation (Krool_Idle)**
-
-**Display the Player Character in Movement Animation (Krool_Hover)**
+**Display the Player Character in Idle Animation (lizard)**
 
 **Display the Enemies Moving Across the Screen (Left to Right)**
 
