@@ -13,15 +13,15 @@ Zachary Saunders - Year 12
 
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/lizard.png)
 
----UPDATED Idle Display for Player Character. Involves no animation---
+---**UPDATED** Idle Display for Player Character. Involves no animation---
 
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Krool_Idle_Show.png)
 
----Default Idle Display for Player Character. Involves no animation---
+---**OLD** Default Idle Display for Player Character. Involves no animation---
 
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/KMDesign/CHARACTERS/Krool_Hover.gif)
 
----Default Display for Player Character During Movement. Minor animation involved---
+---**OLD** Default Display for Player Character During Movement. Minor animation involved---
 
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/KMDesign/CHARACTERS/Monkey_Sprite.png)
 
@@ -38,6 +38,10 @@ Zachary Saunders - Year 12
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/slime.jpg)
 
 ---Default Display for Cavern Enemy. Minor Animation Involved---
+
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/bowser.png)
+
+---Default Display for volcanic Enemy. No Animation Involved---
 
 ## Backgrounds
 
@@ -65,4 +69,6 @@ Zachary Saunders - Year 12
 
 ---Background preset for first level 'Krool's Ship'---
 
+![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/Lava_1.png)
 
+---Background preset for fifth level 'Volcanic Passageway'---
