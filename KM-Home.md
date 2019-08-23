@@ -39,7 +39,7 @@ Kuluru is a Kremling who is working on a special job for King K. Rool. To prove 
 
 IMPLICATIONS
 ------------------------------------------------------------------------------------------------
-Visual Impairment Recognition
+# Visual Impairment Recognition
 
 ## **_Monochromacy_**
 
