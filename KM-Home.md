@@ -74,4 +74,10 @@ IMPLICATIONS
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/KMDesign/PROGRESSION/Tritanopia.png)
 
 ## Summary
-Using https://www.color-blindness.com/coblis-color-blindness-simulator/ I have tested my games form design with all know visual impairments. As far as I can tell anyone that suffers from these visual impairments will still be able to understand the layout of my form. No details are lost in the changes shown in the images above. Obviously some colour details are different but that won't effect the overall usability of the game.
+****Using https://www.color-blindness.com/coblis-color-blindness-simulator/ I have tested my games form design with all know visual impairments. As far as I can tell anyone that suffers from these visual impairments will still be able to understand the layout of my form. No details are lost in the changes shown in the images above. Obviously some colour details are different but that won't effect the overall usability of the game.****
+
+# Health and Safety 
+****I have been sure to consider the implications of creating a game for children. For this I incorporated a minimal amount of violent content in my game. The only violent aspect is the fact that the enemies are trying to hit you. The absence of blood, guns, flashing lights, vulgar language and graphic imagery makes my game suitable for the age demographic.****
+
+# Copyright
+**Similar to other projects I've made this program is more lenient in terms of copyright. When searching for the the content to use for my game I made sure only to source from either trans-formative sources or sources with market copyright. This means that some of my content has market copyright but is valid for educational purposes. All my music is sourced from a youtube channel that makes 8-bit transformations of real video game music **
