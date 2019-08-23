@@ -72,3 +72,6 @@ IMPLICATIONS
 ## **Tritanopia**
 
 ![](https://github.com/ChafuyeeBiscati/KulurusMoves/blob/master/KMDesign/PROGRESSION/Tritanopia.png)
+
+## Summary
+Using https://www.color-blindness.com/coblis-color-blindness-simulator/ I have tested my games form design with all know visual impairments. As far as I can tell anyone that suffers from these visual impairments will still be able to understand the layout of my form. No details are lost in the changes shown in the images above. Obviously some colour details are different but that won't effect the overall usability of the game.
